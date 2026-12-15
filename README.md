@@ -30,4 +30,3 @@ El código calcula y genera las trayectorias de dos proyectiles lanzados con dif
 ## Autor
 
 [Zahid Hidalgo Lechuga]
-[Carolina A. Coyotzi Perdomo]
